@@ -6,6 +6,11 @@ I used 5-7 job listings on indeed.com and monster.com per position in order to f
 
 **Keyword used: "ux designer"**
 **Location used: Nashville, TN**
+**Industries:**
+- health management
+- staffing agency
+- business strategy
+- cognitive computing
 
 **Targeted job titles:**
 - Junior UX Designer
@@ -22,7 +27,8 @@ I used 5-7 job listings on indeed.com and monster.com per position in order to f
 - independent
 - high attention to detail
 - able to understand and use feedback/critiques
-- able to work with non-designers and developers
+- able to work and communicate with non-designers and developer
+- advise and present to non-designers and non-developers
 
 **Technical Skill Requirements**
 - repsponsive design
@@ -31,6 +37,9 @@ I used 5-7 job listings on indeed.com and monster.com per position in order to f
 - typography
 - wireframing
 - user research methods
+- usability testing and analysis
+- flow diagramming 
+- interactive prototyping
 
 **Tool Proficiencies**
 - Photoshop
