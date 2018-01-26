@@ -1,4 +1,3 @@
-# LauraPinell.github.io
 
 This is where I will be create my personal site based on UX research.
 
