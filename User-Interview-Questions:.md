@@ -2,10 +2,11 @@
 
 I used 5-7 job listings on indeed.com and monster.com per position in order to formulate an idea of what is expected of the following position specifically in the Nashville, TN area.
 
-## UX Designer Questions
+## UX Designer Job Description
 
 **Keyword used: "ux designer"**
 **Location used: Nashville, TN**
+**Locations:** Nashville, TN and Franklin, TN
 **Industries:**
 - health management
 - staffing agency
@@ -18,54 +19,6 @@ I used 5-7 job listings on indeed.com and monster.com per position in order to f
 **Skipped titles:**
 - Any position referring to a senior or lead ux designer
 - Graphics designer
-
-**Soft Skill Requirements**
-- creative problem solving
-- quick learner
-- productive worker
-- collaborative
-- independent
-- high attention to detail
-- able to understand and use feedback/critiques
-- able to work and communicate with non-designers and developer
-- advise and present to non-designers and non-developers
-
-**Technical Skill Requirements**
-- repsponsive design
-- mobile user interface design
-- visual design
-- typography
-- wireframing
-- user research methods
-- usability testing and analysis
-- flow diagramming 
-- interactive prototyping
-
-**Tool Proficiencies**
-- Photoshop
-- Illustrator
-- Sketch
-- HTML
-- CSS
-- JavaScript
-
-**Job Tasks**
-- design interfaces
-- expand upon existing templates, UI components and style guidelines
-- prepare designs for development
-- deliver detailed design specs
-- wireframing user flows for new features
-
-**Employer Preferences**
-
-**Personality Wishlist**
-- loves challenges
-- team player
-- tenacious (destroy obstacles)
-- objective thinking
-- happy
-- humble
-- honest
 
 ***
 
