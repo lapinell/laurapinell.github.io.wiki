@@ -2,7 +2,7 @@
 
 I used 5-7 job listings on indeed.com and monster.com per position in order to formulate an idea of what is expected of the following position specifically in the Nashville, TN area.
 
-## [UX Designer Job Description](https://github.com/lapinell/laurapinell.github.io/wiki/UX-Designer-Job-Description-Summary)
+## [UX Designer Job Description Summary](https://github.com/lapinell/laurapinell.github.io/wiki/UX-Designer-Job-Description-Summary)
 
 **Keyword used:** "ux designer"
 
@@ -30,7 +30,7 @@ I used 5-7 job listings on indeed.com and monster.com per position in order to f
 
 ***
 
-## [UI Designer Questions](https://github.com/lapinell/laurapinell.github.io/wiki/UI-Designer-Developer-Job-Description-Summary)
+## [UI Designer Job Description Summary](https://github.com/lapinell/laurapinell.github.io/wiki/UI-Designer-Developer-Job-Description-Summary)
 
 **Keyword used: "ui designer"**
 **Location used: Nashville, TN**
@@ -49,7 +49,7 @@ I used 5-7 job listings on indeed.com and monster.com per position in order to f
 
 ***
 
-## Frontend Developer Questions
+## [Frontend Developer Job Description Summary](#)
 **Keyword used: "front end developer"**
 **Location used: Nashville, TN**
 
