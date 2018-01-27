@@ -24,6 +24,9 @@ I used 5-7 job listings on indeed.com and monster.com per position in order to f
 **Skipped titles:**
 - Any position referring to a senior or lead ux designer
 - Graphics designer
+- UX/UI designer
+- UI Designer
+- Web Designer
 
 ***
 
@@ -38,14 +41,8 @@ I used 5-7 job listings on indeed.com and monster.com per position in order to f
 **Skipped titles:**
 - Any position referring to a senior or lead ui designer
 - Graphics designer
-
-**Skill Requirements**
-
-**Job Tasks**
-
-**Employer Preferences**
-
-**Personality Wishlist**
+- UI/UX designer
+- UX designer
 
 
 ***
