@@ -4,9 +4,12 @@ I used 5-7 job listings on indeed.com and monster.com per position in order to f
 
 ## UX Designer Job Description
 
-**Keyword used: "ux designer"**
-**Location used: Nashville, TN**
+**Keyword used:** "ux designer"
+
+**Location focus:** Nashville, TN
+
 **Locations:** Nashville, TN and Franklin, TN
+
 **Industries:**
 - health management
 - staffing agency
