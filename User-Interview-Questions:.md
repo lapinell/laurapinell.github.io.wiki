@@ -18,6 +18,8 @@ I used 5-7 job listings on indeed.com and monster.com per position in order to f
 
 **Targeted job titles:**
 - Junior UX Designer
+- UX Designer
+- User experience designer
 
 **Skipped titles:**
 - Any position referring to a senior or lead ux designer
