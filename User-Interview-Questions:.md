@@ -2,7 +2,7 @@
 
 I used 5-7 job listings on indeed.com and monster.com per position in order to formulate an idea of what is expected of the following position specifically in the Nashville, TN area.
 
-## UX Designer Job Description
+## [UX Designer Job Description](https://github.com/lapinell/laurapinell.github.io/wiki/UX-Designer-Job-Description-Summary)
 
 **Keyword used:** "ux designer"
 
