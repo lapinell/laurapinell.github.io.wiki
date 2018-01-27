@@ -37,6 +37,8 @@ I used 5-7 job listings on indeed.com and monster.com per position in order to f
 
 **Targeted job titles:**
 - Junior UI Designer
+- UI Designer
+- UI Developer
 
 **Skipped titles:**
 - Any position referring to a senior or lead ui designer
