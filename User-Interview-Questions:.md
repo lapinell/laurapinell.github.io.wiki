@@ -7,7 +7,7 @@ I used 5-7 job listings on indeed.com and monster.com per position in order to f
 - staffing agency
 - business strategy
 - cognitive computing
-- sf
+- financial technology
 
 
 ## [UX Designer Job Description Summary](https://github.com/lapinell/laurapinell.github.io/wiki/UX-Designer-Job-Description-Summary)
