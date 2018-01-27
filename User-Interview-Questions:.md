@@ -59,14 +59,3 @@ I used 5-7 job listings on indeed.com and monster.com per position in order to f
 **Skipped titles:**
 - Any position referring to a senior or lead ui designer
 - Graphics designer
-
-**Skill Requirements**
-
-**Job Tasks**
-
-**Employer Preferences**
-
-**Personality Wishlist**
-
-
-***
