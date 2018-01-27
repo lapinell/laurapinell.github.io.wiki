@@ -2,6 +2,14 @@
 
 I used 5-7 job listings on indeed.com and monster.com per position in order to formulate an idea of what is expected of the following position specifically in the Nashville, TN area.
 
+**Industries include:**
+- health management
+- staffing agency
+- business strategy
+- cognitive computing
+- sf
+
+
 ## [UX Designer Job Description Summary](https://github.com/lapinell/laurapinell.github.io/wiki/UX-Designer-Job-Description-Summary)
 
 **Keyword used:** "ux designer"
@@ -9,12 +17,6 @@ I used 5-7 job listings on indeed.com and monster.com per position in order to f
 **Location focus:** Nashville, TN
 
 **Locations:** Nashville, TN and Franklin, TN
-
-**Industries:**
-- health management
-- staffing agency
-- business strategy
-- cognitive computing
 
 **Targeted job titles:**
 - Junior UX Designer
@@ -49,7 +51,7 @@ I used 5-7 job listings on indeed.com and monster.com per position in order to f
 
 ***
 
-## [Frontend Developer Job Description Summary](#)
+## [Frontend Developer Job Description Summary](https://github.com/lapinell/laurapinell.github.io/wiki/Front-end-Developer-Job-Description-Summary)
 **Keyword used: "front end developer"**
 **Location used: Nashville, TN**
 
