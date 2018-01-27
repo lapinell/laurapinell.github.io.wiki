@@ -64,3 +64,26 @@ I used 5-7 job listings on indeed.com and monster.com per position in order to f
 - Any position referring to a senior or lead ui designer/developer
 - Graphics designer
 - Web developer
+
+# Interview Questions
+
+User Demographics
+1. Full Name
+1. Age
+1. Gender
+1. Company Name
+1. Position
+1. Relation to UX, UI and/or Front end developers
+
+Business Demographics
+1. Industry of company
+1. Industry company serves
+1. Number of employees
+1. Number of c-level (Chief executives or directors) executives
+1. Year of establishment
+1. Number of UX designers, UI designer and front end developer employed (estimated)
+1. Number of back end developers employed (estimated)
+1. Number of marketing personnel employed (estimated)
+
+
+
