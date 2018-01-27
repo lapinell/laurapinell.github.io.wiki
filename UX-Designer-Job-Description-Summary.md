@@ -1,5 +1,6 @@
 **Soft Skill Requirements**
 - creative problem solving
+- desire to learn
 - quick learner
 - productive worker
 - collaborative, able to work in a team
@@ -12,6 +13,9 @@
 - forward-thinking
 - able to translate abstract to concrete, complex to simple
 - client-facing communication
+- critical thinking
+- ability to articulate the rationale behind your decisions
+- leadership
 
 **Technical Skill Requirements**
 - repsponsive design
@@ -23,14 +27,21 @@
 - usability testing and analysis
 - flow diagramming 
 - interactive prototyping
-- agile framework
+- agile development process
+- scrum development process
 - competitor research
+- information architecture
+- data visualization
+- storyboards
+- proof-of-concept mockups
+- final UI designs
 
 **Tool Proficiencies**
 - Photoshop
 - Illustrator
 - Sketch
 - InDesign
+- Invision
 - HTML
 - CSS
 - JavaScript
@@ -43,8 +54,18 @@
 - wireframing user flows for new features
 
 **Employer Preferences**
-- two or more years of user experience design
+- two to five years of user experience design focusing in web applications
 - experience in fast-paced environments
+- Bachelor's degree in:
+   * Design
+   * HCl
+   * Computer Science
+   * related discipline
+- background in one of the following:
+   * interaction design
+   * human-computer interaction
+   * visual/graphic/industrial design
+   * front end development
 
 **Personality Wishlist**
 - loves challenges
@@ -54,3 +75,5 @@
 - happy
 - humble
 - honest
+- desire to learn
+- organized, multitasking
