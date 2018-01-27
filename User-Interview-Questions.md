@@ -114,6 +114,13 @@ I used 5-7 job listings on indeed.com and monster.com per position in order to f
 1. What are some needs that this position fulfills?
 1. What are some frustrations this position resolves?
 1. If there are growth opportunities, where would this position lead?
+1. What soft skills are a must?
+1. What technical skills are a must?
+1. What tool knowledge (software, language, etc) are a must?
+1. What kind of educational background is expected?
+1. What do you look for in a [position] portfolio?
+1. How much experience is preferred? Does that exclude educational hands-on experience?
+1. What do you look for in a resume?
 
 
 
