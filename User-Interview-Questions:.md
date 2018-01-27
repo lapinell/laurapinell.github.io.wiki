@@ -56,8 +56,11 @@ I used 5-7 job listings on indeed.com and monster.com per position in order to f
 **Location used: Nashville, TN**
 
 **Targeted job titles:**
-- Junior UI Designer
+- Front end Designer
+- Front end Developer
+- Front end Web Developer
 
 **Skipped titles:**
-- Any position referring to a senior or lead ui designer
+- Any position referring to a senior or lead ui designer/developer
 - Graphics designer
+- Web developer
